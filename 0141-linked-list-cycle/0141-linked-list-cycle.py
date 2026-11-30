@@ -9,11 +9,12 @@ class Solution:
         aset = set()
         curr = head 
         while curr is not None:
-            if curr in aset:
+            addrs = curr.next
+            if addrs in aset:
                 return True
-            aset.add(curr)
+            aset.add(addrs)
             curr = curr.next
 
-        return False 
+        return False
         
         
