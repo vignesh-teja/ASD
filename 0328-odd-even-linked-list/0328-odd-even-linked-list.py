@@ -5,32 +5,17 @@
 #         self.next = next
 class Solution:
     def oddEvenList(self, head: ListNode | None) -> ListNode | None:
-        curr = head 
-        c =0
-        even = []
-        odd = []
+        if head is None or head.next is None:
+            return head
+        odd = head 
+        even = head.next 
+        even_head = even 
+        while even is not None and even.next is not None:
+            odd.next = odd.next.next 
+            odd = odd.next 
 
-        while curr is not None:
-            if c%2==0:
-                even.append(curr.val)
-            else:
-                odd.append(curr.val)
-            c+=1
-            curr = curr.next 
-        
-        curr = head 
-        e = 0
-        o = 0
-        while e < len(even):
-            curr.val = even[e]
-            e+=1
-            curr = curr.next
-        
-        while o < len(odd):
-            curr.val = odd[o]
-            o+=1
-            curr = curr.next
-
+            even.next = even.next.next
+            even = even.next 
+        odd.next = even_head
         return head
-        
     
