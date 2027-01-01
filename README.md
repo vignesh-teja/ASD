@@ -35,10 +35,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/vignesh-teja/ASD/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/vignesh-teja/ASD/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/vignesh-teja/ASD/tree/master/0234-palindrome-linked-list) |
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/vignesh-teja/ASD/tree/master/0050-powx-n) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/vignesh-teja/ASD/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
